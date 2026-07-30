@@ -19,4 +19,4 @@
 <h2>ABOUT:</h2>
 <p>Fortune Business InsightsTM provides strategic corporate analysis and precise data, assisting organizations of all sizes promptly to make well-informed decisions. Our reports combine comprehensive market studies enriched with relevant data crafted by our seasoned analysts and consultants utilizing industry-leading research tools and methodologies. To this end, we offer services that are designed to help organizations uncover hidden opportunities and comprehend existing competitive challenges.</p>
 <h2>Contact Us:</h2>
-<p>Fortune Business InsightsTM Pvt. Ltd.<br />Phone:<br />U.S.: US +1 833 909 2966 (Toll Free)<br />UK +44 808 502 0280 (Toll Free)<br />APAC +91 744 740 1245<br />Email: sales@fortunebusinessinsights.com</p>
+<p>Fortune Business InsightsTM Pvt. Ltd.<br />Phone:<br />U.S.: US +1 833 909 2966 (Toll Free)<br />UK +44 808 502 0280 (Toll Free)<br />APAC +91 744 740 1245<br />Email: <a href="mailto:sales@fortunebusinessinsights.com">sales@fortunebusinessinsights.com</a>&nbsp;</p>
